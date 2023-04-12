@@ -24,7 +24,6 @@ idea/
 
 node_modules/
 
-.env
 .scraper-env
 ScrappingData/scraper-env
 
@@ -37,3 +36,4 @@ NodejsApp/.prod.env
 NodejsApp/env
 NodejsApp/.env
 NodejsApp/public
+config.bat
